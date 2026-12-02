@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂星岛梦**
 >
-> [访问官网](https://eoht.net/serve/airport/xdm) · [查看套餐与优惠](#stardream-vpn-plans) · [查看测速与解锁](#stardream-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/xdm" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#stardream-vpn-plans) · [查看测速与解锁](#stardream-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：贴心小包年付 ¥96，60GB/月，折合 ¥8/月；需一次支付全年费用。
 > - **服务方式**：直连与 IPLC，兼容客户端；另有 100GB 至 1TB 一次性流量包，原生 IP 节点支持流媒体与 AI。
