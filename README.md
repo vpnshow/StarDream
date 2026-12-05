@@ -1,6 +1,6 @@
 <a id="stardream-vpn-review"></a>
 
-# 星岛梦(StarDream)VPN官网注册地址｜真实测速｜价格与套餐详解
+# 星岛梦机场（StarDream）VPN评测：官网入口、优惠码、套餐与测速
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/xdm) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
@@ -9,12 +9,13 @@
 >
 > <a href="https://eoht.net/serve/airport/xdm" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#stardream-vpn-plans) · [查看测速与解锁](#stardream-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> - **入门方案**：贴心小包年付 ¥96，60GB/月，折合 ¥8/月；需一次支付全年费用。
+> - **年付入门**：贴心小包 ¥96/年，60GB/月（折合 ¥8/月，一次付清）。
+> - **月付入门**：超量150G ¥25/月，150GB/月。
 > - **服务方式**：直连与 IPLC，兼容客户端；另有 100GB 至 1TB 一次性流量包，原生 IP 节点支持流媒体与 AI。
-> - **9 折优惠码**：`nmw888`，适用套餐及与周期优惠叠加情况以结算页为准。
+> - **9 折优惠码**：年付标价已含 8 折，输入 `nmw888` 可在年付价上再打 9 折。
 >
 
-星岛梦（StarDream）也有人称 **XDM**。它提供直连与 IPLC 机场订阅，常见叫法包括“StarDream VPN”“XDM VPN”“XDM 梯子”和“星岛梦机场”。可将订阅导入兼容客户端，再使用其中的代理节点；页面提供多种周期和流量方案，适合先按预算和用量快速筛选。
+星岛梦（StarDream，简称 XDM）提供直连与 IPLC 线路，可按月、按年订阅，也可单买不限时流量包。如果你搜索的是「星梦岛」，可用英文名 StarDream 核对是否是你要找的服务。
 
 <a id="stardream-official-website"></a>
 
@@ -34,7 +35,7 @@
 
 - 原生 IP 节点支持 **Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu** 等流媒体；
 - 支持 **ChatGPT、Copilot、Gemini、TikTok** 等 AI 与内容服务；
-- 订阅兼容 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket**；
+- 订阅兼容 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket**。拿到订阅地址后，可[按设备查看客户端下载与订阅导入教程](https://eoht.net/serve/antiwall/summary)。
 - 节点覆盖香港、台湾、日本、新加坡、美国、英国及其他页面所列地区。
 
 <a id="stardream-vpn-plans"></a>
@@ -44,9 +45,9 @@
 > [!TIP]
 > **优惠码与套餐选择**
 >
-> - **9 折优惠码**：`nmw888`，适用套餐及与周期优惠叠加情况以结算页为准。
+> - **9 折优惠码**：`nmw888`。表中年付价已含 8 折，用码后再打 9 折。例如超量150G 年付 ¥240，用码后为 ¥216。
 > - **新手建议**：轻度使用选**贴心小包**，日常流媒体与 AI 工具推荐**进阶300G / 闪光500G**。
-> - **周期优惠**：页面另列年付 **8** 折、2 年付 **7** 折、3 年付 **6** 折；是否与优惠码叠加及最终价格以结算页为准。
+> - **多年付优惠**：2 年付 7 折，3 年付 6 折。多年付套餐能否使用优惠码以结算页为准。
 >
 
 **支付方式** 支付宝 / 微信支付 / USDT
@@ -97,7 +98,7 @@
 
 ### 星岛梦(StarDream)VPN年付小包和一次性流量包有什么区别？
 
-年付小包每月提供 60GB，购买时一次支付 ¥96；一次性流量包按固定总量计算，不按月重置，用完为止。偶尔使用或做备用时可重点比较有效期和实际总流量。
+年付小包标价 ¥96，一次付清，每月提供 60GB。一次性流量包按固定总量计算，不按月重置，用完为止。偶尔使用或做备用时可重点比较有效期和实际总流量。
 
 <a id="stardream-streaming-ai-support"></a>
 
